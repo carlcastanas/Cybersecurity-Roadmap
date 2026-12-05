@@ -380,7 +380,7 @@ Use keywords from the job description (ATS systems screen aggressively), quantif
 You won't land Senior Pentester first. Realistic entry points: SOC Analyst Tier 1, Junior Security Analyst, IT Support → Security pivot, Help Desk → SOC pivot, GRC Analyst (often an easier entry for non-tech backgrounds), and internships/apprenticeships.
 
 ### 4. Job boards
-[LinkedIn](https://www.linkedin.com/) · [Indeed](https://www.indeed.com/) · [Glassdoor](https://www.glassdoor.com/) · [CyberSecJobs](https://www.cybersecjobs.com/) · [InfoSec Jobs](https://infosec-jobs.com/) · [JobStreet (PH/SEA)](https://www.jobstreet.com/) · [Kalibrr (PH)](https://www.kalibrr.com/) · [Wellfound (startups)](https://wellfound.com/)
+[LinkedIn](https://www.linkedin.com/) · [Indeed](https://www.indeed.com/) · [Glassdoor](https://www.glassdoor.com/) · [CyberSecJobs](https://www.cybersecjobs.com/) · [InfoSec Jobs](https://infosec-jobs.com/) · [JobStreet (PH/SEA)](https://www.jobstreet.com/) · [Kalibrr (PH)](https://www.kalibrr.com/) · [Wellfound (startups)](https://wellfound.com/) · [infosecjobs.io](https://infosecjobs.io/)
 
 ### 5. Network intentionally
 Attend conferences (DEF CON, BSides, RSA, ROOTCON in PH), local meetups, and OWASP chapter events. On LinkedIn, comment thoughtfully — don't just spam connections.
