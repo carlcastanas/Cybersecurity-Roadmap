@@ -426,6 +426,7 @@ Certifications build credibility, validate knowledge, and unlock job filters —
 - **ISACA CISA / CISM / CRISC** — [isaca.org](https://www.isaca.org/credentialing/cisa) — audit, management, and risk; the GRC gold standards.
 - **AWS Certified Security – Specialty** — [aws.amazon.com](https://aws.amazon.com/certification/certified-security-specialty/)
 - **Microsoft SC-100 Cybersecurity Architect Expert** — [learn.microsoft.com](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
+- **Free practice tests for CISSP, CCSP, CISM, CISA, CRISC, SC-200 and AWS Security**: [cyberjobs.cc/cybersecurity-practice-tests](https://cyberjobs.cc/cybersecurity-practice-tests?utm_source=github&utm_medium=list&utm_campaign=cybersecurity-roadmap). No account; each answer gives its reason and names the public document that states it.
 
 > **A practical path for most beginners:**
 > Google Cybersecurity Cert → Security+ → CySA+ (or PenTest+) → then a track cert (OSCP+ for offense, CCSP/SC-100 for cloud, CISA/CISM for GRC, SecAI+ for AI) → CISSP once you have the experience.
