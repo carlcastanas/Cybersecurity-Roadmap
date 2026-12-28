@@ -1,18 +1,24 @@
-# 🛡️ Cybersecurity Roadmap 2026 — Learn Cybersecurity From Zero to Hired
+# 🛡️ Cybersecurity Roadmap 2027 — Learn Cybersecurity From Zero to Hired
 
-> **A free, structured cybersecurity roadmap for beginners, career switchers, and IT pros in 2026.** Networking and OS fundamentals, hands-on labs, certifications (Security+, CySA+, OSCP+, CISSP, CCSP, and the new SecAI+), specialization tracks (SOC/blue team, pentesting, cloud, GRC, IAM), salary data, and a realistic month-by-month study plan — all with vetted, working links.
+> **A free, structured cybersecurity roadmap for beginners, career switchers, and IT pros in 2027.** Networking and OS fundamentals, agentic AI hacking and defense, a current offensive and defensive toolkit, hands-on labs, certifications (Security+ SY0-801, CySA+, SecAI+, OSCP+, OSAI, CISSP), specialization tracks, salary data, and a realistic month-by-month study plan.
 
 Welcome! 🎉 This guide helps you navigate a path into cybersecurity, from foundational knowledge to practical experience and career tips. Whether you're a complete beginner, a career switcher, or an IT professional pivoting into security, this roadmap gives you a clear, structured path. Let's build a secure world together. 🌐🔐
 
 [![GitHub Stars](https://img.shields.io/github/stars/carlcastanas/Cybersecurity-Roadmap)](https://github.com/carlcastanas/Cybersecurity-Roadmap/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/carlcastanas/Cybersecurity-Roadmap)](https://github.com/carlcastanas/Cybersecurity-Roadmap/network/members)
-[![License](https://img.shields.io/github/license/carlcastanas/Cybersecurity-Roadmap)](LICENSE)
+[![Follow on GitHub](https://img.shields.io/github/followers/carlcastanas?label=Follow%20%40carlcastanas&style=social)](https://github.com/carlcastanas)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/carlcastanas/Cybersecurity-Roadmap/pulls)
 ![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=carlcastanas.Cybersecurity-Roadmap)
 
-**Keywords:** cybersecurity roadmap, learn cybersecurity 2026, how to become a cybersecurity analyst, SOC analyst path, penetration testing roadmap, cloud security career, cybersecurity certifications, CompTIA Security+, OSCP, CISSP, SecAI+, AI security, free cybersecurity resources.
+**Keywords:** cybersecurity roadmap 2027, learn cybersecurity, agentic AI hacking, AI pentesting tools, AI red teaming, AI SOC, how to become a cybersecurity analyst, SOC analyst path, penetration testing roadmap, cloud security career, Security+ SY0-801, OSCP, OSAI, CISSP, SecAI+, free cybersecurity resources.
 
-> **🆕 What's new in 2026:** AI-driven attacks *and* defenses (including autonomous "agentic" AI), identity-first and Zero Trust architecture, non-human/machine identity, post-quantum cryptography readiness, deepfake-enabled social engineering, and cloud-native security are reshaping the field. This edition reflects those shifts — and the certification landscape that changed alongside them.
+> **🆕 What's new in the 2027 edition**
+> - **Agentic hacking and defense:** a [new section](#-agentic-ai-hacking--defense) on how AI agents attack, how defenders use them, and how to secure them.
+> - **A current toolkit:** [what people use now](#-2027-toolkit) for offense, defense, cloud, and AI security. Unmaintained projects were removed.
+> - **Security+ changed:** **SY0-801** launched November 17, 2026, and **SY0-701** (English) retires **June 11, 2027**.
+> - **CySA+ changed:** **CS0-004** is current; the English CS0-003 exam retired December 22, 2026.
+> - **New standards:** OWASP Top 10:2025, OWASP Top 10 for LLM Applications 2026, OWASP Top 10 for Agentic Applications, and MITRE ATT&CK v20.
+> - **New rules:** EU Cyber Resilience Act reporting is live, and NIST finalized its post-quantum transition report.
 
 ---
 
@@ -22,21 +28,24 @@ Welcome! 🎉 This guide helps you navigate a path into cybersecurity, from foun
 2. [🚀 Foundation](#-foundation)
 3. [🔎 Fundamentals](#-fundamentals)
 4. [💻 Programming & Scripting](#-programming--scripting)
-5. [🌐 Specialization Tracks](#-specialization-tracks)
-6. [🤖 Emerging Areas (2026 Focus)](#-emerging-areas-2026-focus)
-7. [🧪 Practical Experience & Labs](#-practical-experience--labs)
-8. [📚 Continuous Learning](#-continuous-learning)
-9. [📺 YouTube Channels](#-youtube-channels)
-10. [💼 Job Roles & Salaries](#-job-roles--salaries)
-11. [🔐 Improving Your Skills](#-improving-your-skills)
-12. [💼 Finding a Job](#-finding-a-job)
-13. [📜 Certifications](#-certifications)
-14. [📅 6-Month Roadmap](#-6-month-roadmap)
-15. [📈 Tips for Success](#-tips-for-success)
-16. [📚 Recommended Books](#-recommended-books)
-17. [🤝 Communities](#-communities)
-18. [❓ Frequently Asked Questions](#-frequently-asked-questions)
-19. [🤗 Contributing](#-contributing)
+5. [🤖 Agentic AI: Hacking & Defense](#-agentic-ai-hacking--defense)
+6. [🧰 2027 Toolkit](#-2027-toolkit)
+7. [🌐 Specialization Tracks](#-specialization-tracks)
+8. [🔮 Emerging Areas (2027 Focus)](#-emerging-areas-2027-focus)
+9. [🧪 Practical Experience & Labs](#-practical-experience--labs)
+10. [📚 Continuous Learning](#-continuous-learning)
+11. [📺 YouTube Channels](#-youtube-channels)
+12. [💼 Job Roles & Salaries](#-job-roles--salaries)
+13. [🔐 Improving Your Skills](#-improving-your-skills)
+14. [💼 Finding a Job](#-finding-a-job)
+15. [📜 Certifications](#-certifications)
+16. [📅 6-Month Roadmap](#-6-month-roadmap)
+17. [📈 Tips for Success](#-tips-for-success)
+18. [📚 Recommended Books](#-recommended-books)
+19. [🤝 Communities](#-communities)
+20. [❓ Frequently Asked Questions](#-frequently-asked-questions)
+21. [🤗 Contributing](#-contributing)
+22. [🔔 Follow for Updates](#-follow-for-updates)
 
 ---
 
@@ -71,14 +80,14 @@ Before you can defend systems, you need to understand how they work. These found
 
 - **TCP/IP Networking** 🌐 — the protocol stack the entire internet runs on.
   - [Beej's Guide to Network Programming (free)](https://beej.us/guide/bgnet/)
-  - [TCP/IP Networking — Pluralsight](https://www.pluralsight.com/courses/tcp-ip-networking)
+  - [Introduction to TCP/IP — Coursera](https://www.coursera.org/learn/tcpip)
 
 - **Introduction to Cybersecurity** 🔒 — start with the *why* and the big picture.
-  - [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/certifications/cc) — vendor-neutral entry cert. **Note:** the free "One Million Certified in Cybersecurity" program closed to new enrollments on **May 20, 2026**. The CC is now a standard paid exam (about **$199 + $50 annual maintenance fee**), and a **new exam outline takes effect September 1, 2026**.
+  - [ISC2 Certified in Cybersecurity (CC)](https://www.isc2.org/certifications/cc) — vendor-neutral entry cert with a refreshed outline (September 2026) that adds a dedicated Security Governance domain. The free "One Million Certified" program closed to new enrollments on May 20, 2026, so budget for the exam and the annual maintenance fee, and check ISC2 for current pricing.
   - [Introduction to Cyber Security Specialization — Coursera](https://www.coursera.org/specializations/intro-cyber-security)
 
 - **CompTIA Network+** 📜 — the industry-recognized credential validating your networking knowledge.
-  - [CompTIA Network+ official](https://www.comptia.org/certifications/network)
+  - [CompTIA Network+ official](https://www.comptia.org/en-us/certifications/network/) — current exam is **N10-009**. CompTIA estimates it will retire in 2027, so check for a successor before you book.
 
 - **Virtualization Basics** 🌪️ — you'll spin up virtual labs constantly.
   - [VirtualBox (free)](https://www.virtualbox.org/)
@@ -91,22 +100,23 @@ Before you can defend systems, you need to understand how they work. These found
 With the basics in place, dive into core security concepts and the tools security teams use every day.
 
 - **Security Fundamentals**
-  - [CompTIA Security+ — official](https://www.comptia.org/certifications/security) — the current exam is **SY0-701**. A successor (**SY0-801**, adding AI/LLM security content) is expected to preview in **late 2026**; SY0-701 stays valid and fully recognized, so most people should still take it now.
-  - [Professor Messer's free Security+ training (SY0-701)](https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-training-course/)
+  - [CompTIA Security+ — official](https://www.comptia.org/en-us/certifications/security/) — the current exam is **SY0-801** (V8, launched November 17, 2026). **SY0-701** in English retires on **June 11, 2027**. Starting fresh? Study SY0-801. Already deep into SY0-701? Finish it before the deadline.
+  - Professor Messer: [SY0-801 course page](https://www.professormesser.com/sy0-801-certification-course/) · [free SY0-701 videos](https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/)
   - [Google Cybersecurity Professional Certificate — Coursera](https://www.coursera.org/professional-certificates/google-cybersecurity)
 
 - **The CIA Triad & Core Principles** — Confidentiality, Integrity, Availability: the bedrock of every security decision.
   - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
 
 - **Common Vulnerabilities** ⚠️
-  - [OWASP Top 10 (web app risks)](https://owasp.org/www-project-top-ten/)
+  - [OWASP Top 10:2025 (web app risks)](https://top10.owasp.org/2025/) — the current edition. New entries include **Software Supply Chain Failures** (A03) and **Mishandling of Exceptional Conditions** (A10).
   - [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)
   - [CWE Top 25 Most Dangerous Software Weaknesses](https://cwe.mitre.org/top25/)
+  - [CISA Known Exploited Vulnerabilities (KEV)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and [EPSS](https://www.first.org/epss/) — use these to decide what to patch first. CVSS alone is not enough.
 
 - **Threat Modeling & Attacker Mindset**
-  - [MITRE ATT&CK Framework](https://attack.mitre.org/) — the standard map of how real attackers operate. Learn it cold.
+  - [MITRE ATT&CK Framework](https://attack.mitre.org/) — the standard map of how real attackers operate, now at **v20** (October 2026). Learn it cold.
   - [MITRE D3FEND](https://d3fend.mitre.org/) — the defensive-countermeasures companion to ATT&CK.
-  - [MITRE ATLAS](https://atlas.mitre.org/) — the ATT&CK-style knowledge base for attacks on **AI/ML systems** (increasingly essential in 2026).
+  - [MITRE ATLAS](https://atlas.mitre.org/) — the ATT&CK-style knowledge base for attacks on **AI/ML systems** (essential in 2027).
 
 - **Cybersecurity Frameworks** 📏
   - [NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)
@@ -160,22 +170,129 @@ You don't need to be a software engineer, but you do need to read and write code
 
 ---
 
+## 🤖 Agentic AI: Hacking & Defense
+
+This is the biggest shift in the field. An **AI agent** is a model that can plan, run tools, read the results, and decide what to do next. Attackers use agents to work faster, defenders use them to triage and patch faster, and the agents themselves are now targets.
+
+> ⚠️ **Only test what you own or have written permission to test.** An autonomous agent can leave scope, delete data, or take down a service without asking. Run it in an isolated VM or container, against a lab target, with a spending limit and no real credentials.
+
+### What has actually happened
+- **AI-orchestrated attacks are real.** In November 2025, [Anthropic reported a state-sponsored espionage campaign](https://www.anthropic.com/news/disrupting-AI-espionage) that used an AI agent for an estimated 80–90% of the work against roughly 30 targets. Only a few intrusions succeeded, and the AI sometimes invented credentials.
+- **AI is finding bugs at scale.** Efforts such as [Project Glasswing](https://www.anthropic.com/glasswing) use frontier models to find flaws in critical software. The bottleneck is moving from *finding* bugs to *validating and fixing* them.
+- **Humans still matter.** Agents miss business logic, report false positives, and need someone to set scope and verify results. That someone can be you.
+
+### How agentic hacking works
+| Stage | What an agent does | What the human does |
+|---|---|---|
+| Recon | Maps hosts, endpoints, and technologies | Sets scope and rules of engagement |
+| Discovery | Picks and runs scanners, reads source code | Removes noise and adds business context |
+| Validation | Tries to prove a finding with a working proof of concept | Confirms impact and stops unsafe actions |
+| Reporting | Drafts findings and fixes | Verifies every claim and owns the report |
+
+### AI pentesting agents to study
+| Tool | Best for | Notes |
+|---|---|---|
+| [Strix](https://github.com/usestrix/strix) | Testing code, web apps, and APIs | Open source (Apache-2.0) |
+| [Shannon](https://github.com/KeygraphHQ/shannon) | White-box web and API testing | Needs source code; AGPL-3.0 |
+| [PentAGI](https://github.com/vxcontrol/pentagi) | Self-hosted multi-agent testing | Runs in Docker |
+| [PentestGPT](https://github.com/GreyDGL/PentestGPT) | Learning how these agents work | Started as academic research |
+| [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) | Connecting AI clients to security tools over MCP | Very broad tool access, so isolate it |
+| [XBOW](https://xbow.com/) | Autonomous testing for companies | Commercial |
+
+### Attacks against AI systems
+Learn these three lists:
+- [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/) — led by Prompt Injection, Sensitive Information Disclosure, and Excessive Agency.
+- [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026) — covers goal hijacking, tool misuse, identity and privilege abuse, memory poisoning, and rogue agents.
+- [MITRE ATLAS](https://atlas.mitre.org/) — attacker tactics and techniques against AI systems.
+
+**Test AI systems with:**
+- [garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner
+- [PyRIT](https://github.com/microsoft/PyRIT) — Microsoft's AI red teaming toolkit
+- [promptfoo](https://github.com/promptfoo/promptfoo) — red teaming and regression tests for prompts, agents, and RAG
+- [Snyk Agent Scan](https://github.com/snyk/agent-scan) (formerly mcp-scan) and [Cisco MCP Scanner](https://github.com/cisco-ai-defense/mcp-scanner) — check MCP servers and agent skills
+
+### How to defend AI agents
+1. **Least privilege** — give each agent its own identity, short-lived credentials, and only the tools it needs.
+2. **Treat all input as untrusted** — web pages, emails, files, and tool output can carry prompt injection.
+3. **Human approval** for risky actions such as payments, deletions, deployments, and permission changes.
+4. **Sandbox and limit egress** — isolate code execution and control where data can go.
+5. **Vet MCP servers, plugins, and skills** — treat them as software supply chain. See the [MCP security best practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices).
+6. **Log every tool call** and keep a tested kill switch.
+7. **Do not rely on one filter** — guardrails such as [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) and [Purple Llama](https://github.com/meta-llama/PurpleLlama) help, but they can be bypassed.
+
+### How defenders use AI
+- **AI-assisted SOC:** [Microsoft Security Copilot](https://www.microsoft.com/en-us/security/business/ai-machine-learning/microsoft-security-copilot), [CrowdStrike Charlotte AI](https://www.crowdstrike.com/en-us/platform/charlotte-ai/), [Google Security Operations](https://cloud.google.com/security/products/security-operations), and [SentinelOne Purple AI](https://www.sentinelone.com/platform/purple/) triage alerts, summarize incidents, and help write queries.
+- **Code review:** [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) and similar tools review pull requests for vulnerabilities.
+- **Your job:** check the evidence behind an AI verdict, tune detections, and decide on containment.
+
+---
+
+## 🧰 2027 Toolkit
+
+You do not need every tool here. Learn the **bold** ones first, then go deep in your track.
+
+### Offense (authorized testing only)
+| Purpose | Tools |
+|---|---|
+| Operating system | **[Kali Linux](https://www.kali.org/)** ([2026.4](https://www.kali.org/blog/kali-linux-2026.4-release/) was released December 24, 2026) |
+| Recon and scanning | **[Nmap](https://nmap.org/)**, [Nuclei](https://github.com/projectdiscovery/nuclei), [ffuf](https://github.com/ffuf/ffuf) |
+| Web and API | **[Burp Suite](https://portswigger.net/burp)**, [Caido](https://caido.io/) |
+| Exploitation | **[Metasploit](https://www.metasploit.com/)** |
+| Active Directory and identity | **[BloodHound](https://github.com/SpecterOps/BloodHound)**, [NetExec](https://github.com/Pennyw0rth/NetExec) (the maintained successor to CrackMapExec) |
+| Password auditing | [Hashcat](https://hashcat.net/hashcat/) |
+| Adversary emulation | [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team), [Caldera](https://github.com/apache/caldera), [Sliver](https://github.com/BishopFox/sliver) |
+
+### Defense
+| Purpose | Tools |
+|---|---|
+| SIEM and XDR | **[Splunk](https://www.splunk.com/)**, **[Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/)**, [Elastic Security](https://www.elastic.co/security), [Wazuh](https://wazuh.com/) (free) |
+| Network monitoring | **[Wireshark](https://www.wireshark.org/)**, [Zeek](https://zeek.org/), [Suricata](https://suricata.io/), [Security Onion](https://securityonionsolutions.com/) |
+| Detection engineering | **[Sigma](https://github.com/SigmaHQ/sigma)**, [YARA](https://virustotal.github.io/yara/) |
+| Forensics and response | [Velociraptor](https://github.com/Velocidex/velociraptor), [Volatility](https://volatilityfoundation.org/), [Hayabusa](https://github.com/Yamato-Security/hayabusa) |
+| Threat intelligence | [MISP](https://github.com/MISP/MISP), [OpenCTI](https://github.com/OpenCTI-Platform/opencti) |
+| Reverse engineering | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) |
+
+### Cloud, code, and supply chain
+| Purpose | Tools |
+|---|---|
+| Cloud posture | [Prowler](https://github.com/prowler-cloud/prowler) (open source), [Wiz](https://www.wiz.io/) (commercial) |
+| Containers and Kubernetes | **[Trivy](https://github.com/aquasecurity/trivy)**, [Falco](https://github.com/falcosecurity/falco) |
+| Code scanning | **[Semgrep](https://github.com/semgrep/semgrep)** |
+| Secret scanning | [TruffleHog](https://github.com/trufflesecurity/trufflehog), [Gitleaks](https://github.com/gitleaks/gitleaks) |
+| SBOM and signing | [Syft](https://github.com/anchore/syft), [Cosign](https://github.com/sigstore/cosign) |
+
+### What organizations rely on to defend themselves
+- **Phishing-resistant MFA and passkeys** instead of SMS codes.
+- **EDR/XDR plus identity threat detection**, because attackers often log in rather than break in.
+- **Risk-based patching** driven by CISA KEV and EPSS.
+- **Zero Trust access** and network segmentation.
+- **Immutable, tested backups** against ransomware.
+- **An inventory of AI tools and agents**, including unapproved "shadow AI."
+
+---
+
 ## 🌐 Specialization Tracks
 
-After fundamentals, pick a track. Specialists tend to out-earn generalists, and most 2026 roles expect depth, not just breadth. Below are the major tracks with the certifications that signal expertise in each.
+After fundamentals, pick a track. Specialists tend to out-earn generalists, and most 2027 roles expect depth, not just breadth. Below are the major tracks with the certifications that signal expertise in each.
 
 ### 1. Security Operations / SOC Analyst (Blue Team) 🛡️
 **You'll do:** monitor SIEM alerts, investigate incidents, respond to threats.
-- [CompTIA Security+](https://www.comptia.org/certifications/security)
-- [CompTIA CySA+](https://www.comptia.org/certifications/cybersecurity-analyst)
+- [CompTIA Security+ (SY0-801)](https://www.comptia.org/en-us/certifications/security/)
+- [CompTIA CySA+ (CS0-004)](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/)
+- [TryHackMe Security Analyst Level 1 (SAL1)](https://tryhackme.com/certification/security-analyst-level-1) — includes live SOC simulations
 - [Blue Team Level 1 (BTL1)](https://www.securityblue.team/why-btl1)
+- [Microsoft SC-200: Security Operations Analyst](https://learn.microsoft.com/en-us/credentials/certifications/security-operations-analyst/)
+
+**2027 skill to add:** reviewing and correcting AI triage. Learn to check an AI verdict against raw logs.
 
 ### 2. Penetration Testing / Red Team 💻
 **You'll do:** simulate attacks to find weaknesses before real adversaries do.
-- [CompTIA PenTest+](https://www.comptia.org/certifications/pentest)
+- [CompTIA PenTest+ (PT0-003)](https://www.comptia.org/en-us/certifications/pentest/)
 - [INE eJPT (great entry-level practical)](https://security.ine.com/certifications/ejpt-certification/)
 - [Certified Ethical Hacker (CEH)](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/)
 - [OffSec PEN-200 → OSCP / OSCP+](https://www.offsec.com/courses/pen-200/) — the gold-standard hands-on cert. Since **November 2024**, passing awards both the lifetime **OSCP** and the 3-year **OSCP+**; the exam now includes a mandatory Active Directory "assumed compromise" set and no longer awards bonus points.
+
+**2027 skill to add:** supervising AI pentesting agents, and testing AI features inside normal web apps.
 
 ### 3. Incident Response & Digital Forensics 🔍
 **You'll do:** investigate breaches, recover evidence, write up what happened.
@@ -193,12 +310,12 @@ After fundamentals, pick a track. Specialists tend to out-earn generalists, and 
 - [ISC2 CISSP](https://www.isc2.org/certifications/cissp)
 - [ISC2 CISSP-ISSAP (Architecture concentration)](https://www.isc2.org/certifications/issap)
 - [ISACA CISM — Information Security Manager](https://www.isaca.org/credentialing/cism)
-- [CompTIA SecurityX (the successor to CASP+)](https://www.comptia.org/certifications/comptia-advanced-security-practitioner) — vendor-neutral advanced/architect-level cert. Existing CASP+ holders transition automatically, no retake required.
+- [CompTIA SecurityX (the successor to CASP+)](https://www.comptia.org/en-us/certifications/securityx/) — vendor-neutral advanced/architect-level cert. Existing CASP+ holders transition automatically, no retake required.
 
 ### 6. Cloud Security ☁️
 The fastest-growing specialization. Almost every org runs hybrid/multi-cloud now.
-- [ISC2 CCSP](https://www.isc2.org/certifications/ccsp)
-- [AWS Certified Security – Specialty](https://aws.amazon.com/certification/certified-security-specialty/)
+- [ISC2 CCSP](https://www.isc2.org/certifications/ccsp) — outline refreshed August 2026 with AI/ML topics
+- [AWS Certified Security – Specialty (SCS-C03)](https://aws.amazon.com/certification/certified-security-specialty/)
 - [Microsoft SC-100: Cybersecurity Architect Expert](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
 - [Google Cloud Professional Cloud Security Engineer](https://cloud.google.com/learn/certification/cloud-security-engineer)
 
@@ -208,38 +325,44 @@ The fastest-growing specialization. Almost every org runs hybrid/multi-cloud now
 - [Certified DevSecOps Professional (CDP)](https://www.practical-devsecops.com/certified-devsecops-professional/)
 
 ### 8. Identity & Access Management (IAM) 🪪
-Identity is the new perimeter in 2026 — and **non-human / machine identity** (service accounts, API keys, and AI agents) is now one of the fastest-growing attack surfaces.
+Identity is the new perimeter — and **non-human / machine identity** (service accounts, API keys, and AI agents) is now one of the fastest-growing attack surfaces.
 - [Microsoft SC-300: Identity and Access Administrator](https://learn.microsoft.com/en-us/credentials/certifications/identity-and-access-administrator/)
-- [Okta certifications](https://www.okta.com/services/training/certification/)
+- [Okta certifications](https://www.okta.com/services/certification/)
 
-### 9. AI Security 🧠 (new track)
+### 9. AI Security & AI Red Teaming 🧠
 Securing AI systems — and using AI safely inside security operations — is now its own career path.
 - [CompTIA SecAI+ (CY0-001)](https://www.comptia.org/en-us/certifications/secai/) — launched **February 17, 2026**, the first vendor-neutral certification focused on securing AI systems *and* leveraging AI in security operations. Recommended after Security+/CySA+/PenTest+.
-- Free foundations: [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/), [MITRE ATLAS](https://atlas.mitre.org/), and the [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).
+- [OffSec AI-300 → OSAI / OSAI+](https://www.offsec.com/courses/ai-300/) — advanced AI red teaming with a 24-hour practical exam. OSAI does not expire; OSAI+ lasts three years. Take it after OSCP-level experience.
+- [HTB Academy AI Red Teamer path](https://academy.hackthebox.com/path/preview/ai-red-teamer) — built in collaboration with Google.
+- Free foundations: [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/), [OWASP AI Testing Guide](https://owasp.org/www-project-ai-testing-guide/), [MITRE ATLAS](https://atlas.mitre.org/), and the [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).
 
 ---
 
-## 🤖 Emerging Areas (2026 Focus)
+## 🔮 Emerging Areas (2027 Focus)
 
 These aren't fringe topics anymore — they appear in mainstream job descriptions. Building familiarity here will set you apart.
 
-- **AI Security & Adversarial ML** 🧠 — how attackers exploit AI systems (prompt injection, training-data poisoning, model extraction, jailbroken LLMs) and how defenders use AI for detection. In 2026, **agentic AI** — autonomous agents that reason, plan, and act — is being used on *both* sides: to automate parts of the attack kill chain, and to accelerate SOC triage and investigation. "Autonomous agent hijacking" is now a recognized attack category.
-  - [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
-  - [MITRE ATLAS — adversarial threat landscape for AI systems](https://atlas.mitre.org/)
-  - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- **Agentic AI security** 🧠 — covered in depth in [Agentic AI: Hacking & Defense](#-agentic-ai-hacking--defense). For governance, start with the [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) and [Google's Secure AI Framework (SAIF)](https://saif.google/).
+
+- **Faster exploitation** ⏱️ — AI shortens the time between a vulnerability becoming public and being exploited. Exposure management, KEV-driven patching, and quick isolation matter more than long scan reports.
 
 - **Deepfakes & AI-Enabled Social Engineering** 🎭 — voice- and video-cloning are now routinely used in fraud and business-email-compromise. The defensive shift is toward *contextual verification* (out-of-band callbacks, code words, verifying intent) rather than trying to spot fakes visually.
 
 - **Non-Human Identity (NHI) & Machine Identity** 🤖🪪 — service accounts, API keys, secrets, and AI-agent credentials now vastly outnumber human identities and are a top lateral-movement vector. Expect to see NHI governance in more job descriptions.
+  - [SPIFFE — workload identity standard](https://spiffe.io/)
 
 - **Zero Trust Architecture** 🚧 — "never trust, always verify." The replacement for perimeter-based security, now extended to devices, workloads, APIs, and AI systems.
   - [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
   - [CISA Zero Trust Maturity Model](https://www.cisa.gov/zero-trust-maturity-model)
 
-- **Post-Quantum Cryptography (PQC)** 🔮 — NIST finalized its first three quantum-resistant standards in **August 2024**: **ML-KEM (FIPS 203)** for key exchange, **ML-DSA (FIPS 204)** and **SLH-DSA (FIPS 205)** for signatures. **HQC** was selected as a backup KEM in **March 2025**, and a FALCON-based signature standard (**FIPS 206**) is in progress. "Harvest now, decrypt later" attacks make migration urgent.
+- **Post-Quantum Cryptography (PQC)** 🔮 — three standards are final: **ML-KEM (FIPS 203)** for key exchange, and **ML-DSA (FIPS 204)** and **SLH-DSA (FIPS 205)** for signatures. **HQC** and **FN-DSA (planned FIPS 206)** are still in development. NIST's transition report, finalized in October 2026, deprecates quantum-vulnerable public-key algorithms after **2030** and disallows them after **2035**. Start with a cryptographic inventory, because "harvest now, decrypt later" makes long-lived data a target today.
+  - [NIST IR 8547 — Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final)
   - [NIST Post-Quantum Cryptography Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
 
-- **Supply Chain & Software Bill of Materials (SBOM)**
+- **Security regulation** ⚖️ — under the EU **Cyber Resilience Act**, manufacturers have had to report actively exploited vulnerabilities and severe incidents since **September 11, 2026**, with an early warning due within 24 hours. The main obligations apply from **December 11, 2027**. This affects anyone selling connected products in the EU and creates GRC and product security work.
+  - [European Commission — CRA reporting obligations](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting)
+
+- **Supply Chain & Software Bill of Materials (SBOM)** — now A03 in the OWASP Top 10:2025. It includes packages, CI/CD pipelines, AI models, and MCP servers.
   - [CISA SBOM resources](https://www.cisa.gov/sbom)
   - [SLSA — Supply-chain Levels for Software Artifacts](https://slsa.dev/)
 
@@ -266,13 +389,25 @@ Certifications open doors; hands-on skills get you hired. Hiring managers consis
 - **Blue Team Labs Online** 🔵 — defender-focused challenges — [blueteamlabs.online](https://blueteamlabs.online/)
 - **LetsDefend** — SOC analyst simulation — [letsdefend.io](https://letsdefend.io/)
 - **Proving Grounds (OffSec)** — OSCP-like practice — [offsec.com/labs](https://www.offsec.com/labs/individual/)
+- **CyberDefenders** 🔵 — blue team and forensics challenges — [cyberdefenders.org](https://cyberdefenders.org/)
+- **pwn.college** 🎓 — free, structured systems security and exploitation — [pwn.college](https://pwn.college/)
+- **flaws.cloud** ☁️ — free AWS security challenges — [flaws.cloud](http://flaws.cloud/)
+- **CloudGoat** 🐐 — vulnerable-by-design AWS labs — [github.com/RhinoSecurityLabs/cloudgoat](https://github.com/RhinoSecurityLabs/cloudgoat)
 - **RangeForce** — interactive defense labs — [rangeforce.com](https://www.rangeforce.com/)
+
+### AI Hacking Labs
+- [PortSwigger — Web LLM attacks](https://portswigger.net/web-security/llm-attacks) (free) — the best starting point
+- [Lakera Gandalf](https://gandalf.lakera.ai/) — a prompt injection game
+- [HackAPrompt](https://www.hackaprompt.com/) — AI red teaming challenges
+- [Microsoft AI Red Teaming Playground Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) — self-hosted labs
+- [Damn Vulnerable MCP Server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) — practice MCP attacks locally
 
 ### Build a Home Lab
 A home lab is one of the best portfolio builders. Common setups:
-- **Active Directory lab** — a domain controller + a couple of Windows clients + a Kali attacker.
-- **Detection lab** — the [DetectionLab project](https://github.com/clong/DetectionLab) ships a pre-built Splunk + Velociraptor + Sysmon environment. (Check the repo's current status/notes before relying on it.)
-- **SOC-in-a-box** — [Security Onion](https://securityonionsolutions.com/), the ELK/Elastic Stack, or [Wazuh](https://wazuh.com/).
+- **Active Directory lab** — [GOAD (Game of Active Directory)](https://github.com/Orange-Cyberdefense/GOAD) deploys a vulnerable AD environment. You can also build your own domain controller, a couple of Windows clients, and a Kali attacker.
+- **Detection lab** — run [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team) tests against a Windows VM with Sysmon, then write [Sigma](https://github.com/SigmaHQ/sigma) rules to catch them. (The older DetectionLab project is no longer maintained.)
+- **SOC-in-a-box** — [Security Onion](https://securityonionsolutions.com/), the Elastic Stack, or [Wazuh](https://wazuh.com/).
+- **Agentic AI lab** — run an AI pentesting agent in an isolated VM against a deliberately vulnerable app. Record what it found, what it missed, and what it got wrong. This makes an excellent portfolio project.
 
 ---
 
@@ -312,13 +447,13 @@ Brian Krebs · Bruce Schneier · SwiftOnSecurity · Marcus Hutchins (MalwareTech
 - [Hak5](https://www.youtube.com/@hak5) — hacking gear and techniques
 - [STÖK](https://www.youtube.com/@STOKfredrik) — bug bounty hunting
 - [InsiderPhD](https://www.youtube.com/@InsiderPhD) — bug bounty and API security
-- [LowLevelLearning](https://www.youtube.com/@LowLevelLearning) — low-level systems and security
+- [Low Level](https://www.youtube.com/@LowLevelTV) — low-level systems and security
 
 ---
 
 ## 💼 Job Roles & Salaries
 
-The ranges below are **2025–2026 estimates** and vary widely by experience, location, industry, and certifications. Always cross-check with current sources before making decisions.
+The ranges below are **rough estimates carried over from the 2026 edition** and vary widely by experience, location, industry, and certifications. Always check current sources before making decisions.
 
 | Job Role                  | Avg. Salary (PHP) | Avg. Salary (USD)  | Avg. Salary (AUD) |
 |---------------------------|-------------------|--------------------|-------------------|
@@ -337,11 +472,14 @@ The ranges below are **2025–2026 estimates** and vary widely by experience, lo
 | CISO                      | ₱4,000,000+       | $200,000–$400,000+ | AU$250,000+       |
 
 ### Verify current numbers here
-- **Philippines:** [JobStreet](https://www.jobstreet.com.ph/), [PayScale Philippines](https://www.payscale.com/research/PH/Country=Philippines/Salary), [Kalibrr](https://www.kalibrr.com/)
+- **Philippines:** [JobStreet](https://www.jobstreet.com.ph/), [Kalibrr](https://www.kalibrr.com/)
 - **United States:** [BLS Occupational Outlook Handbook](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm), [Glassdoor](https://www.glassdoor.com/), [Levels.fyi](https://www.levels.fyi/)
-- **Australia:** [SEEK Salary Guide](https://www.seek.com.au/career-advice/page/salary-guide), [Hays Salary Guide](https://www.hays.com.au/salary-guide)
+- **Australia:** [SEEK — Cyber Security Analyst salary](https://www.seek.com.au/career-advice/role/cyber-security-analyst/salary), [Hays Salary Guide](https://www.hays.com.au/salary-guide)
 
-> **Market note (2026):** the global cybersecurity workforce gap remains large (commonly cited around **4+ million** unfilled roles), and **AI-security** roles are among the fastest-growing. Demand is strong, but entry-level competition has tightened — hands-on skills and a visible portfolio matter more than ever.
+> **Market note (2027):**
+> - **US demand:** the [BLS](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm) reports a median of **$129,180** for information security analysts (May 2025) and projects **21% growth** from 2025 to 2035.
+> - **Skills in demand:** in the [2026 ISC2 Workforce Study](https://www.isc2.org/Insights/2026/12/2026-ISC2-Cybersecurity-Workforce-Study), **AI/ML** was the top skills need (41%), and **63%** reported staffing shortages.
+> - **Reality check:** **25%** of respondents also reported cybersecurity layoffs. Entry-level competition is tough, so hands-on skills and a visible portfolio matter.
 
 ---
 
@@ -364,7 +502,9 @@ The ranges below are **2025–2026 estimates** and vary widely by experience, lo
 
 7. **Join communities** 🌐 — Discord servers, Reddit, local DEF CON groups, OWASP and ISC2 chapters.
 
-8. **Self-audit regularly** 🔍 — review your digital footprint quarterly and run [Have I Been Pwned](https://haveibeenpwned.com/) checks.
+8. **Use AI safely** 🤖 — never paste secrets, client data, or private code into unapproved AI tools. Verify AI output before acting on it, and limit what connected agents can access.
+
+9. **Self-audit regularly** 🔍 — review your digital footprint quarterly and run [Have I Been Pwned](https://haveibeenpwned.com/) checks.
 
 ---
 
@@ -380,13 +520,13 @@ Use keywords from the job description (ATS systems screen aggressively), quantif
 You won't land Senior Pentester first. Realistic entry points: SOC Analyst Tier 1, Junior Security Analyst, IT Support → Security pivot, Help Desk → SOC pivot, GRC Analyst (often an easier entry for non-tech backgrounds), and internships/apprenticeships.
 
 ### 4. Job boards
-[LinkedIn](https://www.linkedin.com/) · [Indeed](https://www.indeed.com/) · [Glassdoor](https://www.glassdoor.com/) · [CyberSecJobs](https://www.cybersecjobs.com/) · [InfoSec Jobs](https://infosec-jobs.com/) · [JobStreet (PH/SEA)](https://www.jobstreet.com/) · [Kalibrr (PH)](https://www.kalibrr.com/) · [Wellfound (startups)](https://wellfound.com/)
+[LinkedIn](https://www.linkedin.com/) · [Indeed](https://www.indeed.com/) · [Glassdoor](https://www.glassdoor.com/) · [CyberSecJobs](https://www.cybersecjobs.com/) · [JobStreet (PH/SEA)](https://www.jobstreet.com/) · [Kalibrr (PH)](https://www.kalibrr.com/) · [Wellfound (startups)](https://wellfound.com/)
 
 ### 5. Network intentionally
 Attend conferences (DEF CON, BSides, RSA, ROOTCON in PH), local meetups, and OWASP chapter events. On LinkedIn, comment thoughtfully — don't just spam connections.
 
 ### 6. Prepare for interviews
-Common technical topics: networking (OSI/TCP), the cyber kill chain, MITRE ATT&CK, common attacks (XSS, SQLi, phishing), and IR basics. Behavioral: "tell me about a time you handled a difficult problem." Practical: many companies use scenario-based interviews or take-home labs.
+Common technical topics: networking (OSI/TCP), the cyber kill chain, MITRE ATT&CK, common attacks (XSS, SQLi, phishing), prompt injection, and IR basics. Be ready to explain how you use AI tools and how you verify their output. Behavioral: "tell me about a time you handled a difficult problem." Practical: many companies use scenario-based interviews or take-home labs.
 
 ### 7. Stay persistent
 Track applications in a spreadsheet, ask for feedback on rejections, and keep learning while you apply.
@@ -399,19 +539,20 @@ Certifications build credibility, validate knowledge, and unlock job filters —
 
 ### Entry-Level (start here)
 
-- **CompTIA Security+ (SY0-701)** — [comptia.org/certifications/security](https://www.comptia.org/certifications/security)
-  Appears in a large share of entry-level postings and satisfies the DoD 8140 baseline. The most universally useful first cert. (Successor **SY0-801** with AI content is expected to preview in late 2026; a current Security+ stays valid for three years regardless of version.)
+- **CompTIA Security+ (SY0-801)** — [comptia.org](https://www.comptia.org/en-us/certifications/security/)
+  Appears in a large share of entry-level postings, and the most universally useful first cert. SY0-801 is current; SY0-701 (English) can be taken until **June 11, 2027**. Both earn the same three-year credential.
 - **Google Cybersecurity Professional Certificate** — [Coursera](https://www.coursera.org/professional-certificates/google-cybersecurity)
   Great for career switchers; budget-friendly with hands-on labs.
 - **ISC2 Certified in Cybersecurity (CC)** — [isc2.org/certifications/cc](https://www.isc2.org/certifications/cc)
-  Vendor-neutral and foundational. The free "One Million Certified" program **closed to new enrollments on May 20, 2026**; the CC is now a standard paid exam (~$199 + $50 AMF), with a **new exam outline effective September 1, 2026**.
-- **CompTIA Network+** — [comptia.org/certifications/network](https://www.comptia.org/certifications/network)
+  Vendor-neutral and foundational, with an updated outline since September 2026. The free program closed in May 2026.
+- **CompTIA Network+ (N10-009)** — [comptia.org](https://www.comptia.org/en-us/certifications/network/)
   Networking foundation. Recommended before Security+ if you lack a networking background.
 
 ### Intermediate (after a year or two)
 
-- **CompTIA CySA+** — [comptia.org/certifications/cybersecurity-analyst](https://www.comptia.org/certifications/cybersecurity-analyst) — best second cert for SOC/blue-team careers.
-- **CompTIA PenTest+** — [comptia.org/certifications/pentest](https://www.comptia.org/certifications/pentest) — bridge to offensive security before OSCP.
+- **TryHackMe SAL1** — [tryhackme.com](https://tryhackme.com/certification/security-analyst-level-1) — practical SOC exam. Pair it with Security+, which HR filters recognize more.
+- **CompTIA CySA+ (CS0-004)** — [comptia.org](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/) — new version since June 2026; best second cert for SOC/blue-team careers.
+- **CompTIA PenTest+ (PT0-003)** — [comptia.org](https://www.comptia.org/en-us/certifications/pentest/) — bridge to offensive security before OSCP.
 - **CompTIA SecAI+ (CY0-001)** — [comptia.org/en-us/certifications/secai](https://www.comptia.org/en-us/certifications/secai/) — launched **Feb 17, 2026**; the first vendor-neutral AI-security cert. Builds on Security+/CySA+/PenTest+ and covers securing AI systems, AI-assisted security operations, and AI governance/risk/compliance.
 - **Certified Ethical Hacker (CEH)** — [eccouncil.org](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/) — HR-friendly but criticized as theory-heavy; often required for government roles.
 - **INE eJPT** — [security.ine.com](https://security.ine.com/certifications/ejpt-certification/) — affordable, practical entry to pentesting.
@@ -419,16 +560,17 @@ Certifications build credibility, validate knowledge, and unlock job filters —
 ### Advanced / Specialist
 
 - **OSCP / OSCP+ (OffSec)** — [offsec.com/courses/pen-200](https://www.offsec.com/courses/pen-200/) — gold standard for hands-on pentesting. OSCP is lifetime; **OSCP+** carries a 3-year validity (renewable via the OffSec CPE program, a recert exam, or another qualifying OffSec exam). Both are awarded on passing.
-- **CompTIA SecurityX (formerly CASP+)** — [comptia.org](https://www.comptia.org/certifications/comptia-advanced-security-practitioner) — advanced/architect-level; CASP+ holders transition automatically.
+- **OSAI / OSAI+ (OffSec AI-300)** — [offsec.com/courses/ai-300](https://www.offsec.com/courses/ai-300/) — advanced AI red teaming with a 24-hour practical exam.
+- **CompTIA SecurityX (formerly CASP+)** — [comptia.org](https://www.comptia.org/en-us/certifications/securityx/) — advanced/architect-level; CASP+ holders transition automatically.
 - **GIAC GCIH / GSEC / GCFA / GPEN / GWAPT** — [giac.org/certifications](https://www.giac.org/certifications/) — highly respected but expensive (typically paired with SANS training).
-- **ISC2 CISSP** — [isc2.org/certifications/cissp](https://www.isc2.org/certifications/cissp) — the leadership/architecture gold standard. Requires 5 years' experience.
-- **ISC2 CCSP** — [isc2.org/certifications/ccsp](https://www.isc2.org/certifications/ccsp) — cloud security expert. Check ISC2 for the current exam outline before scheduling.
+- **ISC2 CISSP** — [isc2.org/certifications/cissp](https://www.isc2.org/certifications/cissp) — the leadership/architecture gold standard. Requires 5 years' experience. **A new exam outline takes effect April 15, 2027**, so match your study materials to your exam date.
+- **ISC2 CCSP** — [isc2.org/certifications/ccsp](https://www.isc2.org/certifications/ccsp) — cloud security expert. The outline changed in August 2026, so avoid older study guides.
 - **ISACA CISA / CISM / CRISC** — [isaca.org](https://www.isaca.org/credentialing/cisa) — audit, management, and risk; the GRC gold standards.
-- **AWS Certified Security – Specialty** — [aws.amazon.com](https://aws.amazon.com/certification/certified-security-specialty/)
-- **Microsoft SC-100 Cybersecurity Architect Expert** — [learn.microsoft.com](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/)
+- **AWS Certified Security – Specialty (SCS-C03)** — [aws.amazon.com](https://aws.amazon.com/certification/certified-security-specialty/)
+- **Microsoft SC-100 Cybersecurity Architect Expert** — [learn.microsoft.com](https://learn.microsoft.com/en-us/credentials/certifications/cybersecurity-architect-expert/) — the English exam is updated January 19, 2027.
 
 > **A practical path for most beginners:**
-> Google Cybersecurity Cert → Security+ → CySA+ (or PenTest+) → then a track cert (OSCP+ for offense, CCSP/SC-100 for cloud, CISA/CISM for GRC, SecAI+ for AI) → CISSP once you have the experience.
+> Google Cybersecurity Cert → Security+ → CySA+ (or PenTest+) → then a track cert (OSCP+ for offense, CCSP/SC-100 for cloud, CISA/CISM for GRC, SecAI+ then OSAI for AI) → CISSP once you have the experience.
 
 ---
 
@@ -436,14 +578,14 @@ Certifications build credibility, validate knowledge, and unlock job filters —
 
 A realistic plan. Adjust the pace to your schedule — full-time learners can compress this; nights/weekends learners may stretch to 9–12 months.
 
-| Month       | Focus Area                        | Activities                                                                                                              | Resources                                                                                                                                     |
-|-------------|-----------------------------------|------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-| **Month 1** | Networking + Linux                | Set up a home lab in VirtualBox; install Ubuntu and Kali; complete networking basics; practice on the Linux CLI         | [Cisco NetAcad](https://www.netacad.com/), [Linux Journey](https://linuxjourney.com/), [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) |
-| **Month 2** | Security fundamentals + CIA triad | Begin Security+ study; learn the CIA triad, AAA, common threats; skim NIST CSF 2.0                                       | [Professor Messer Security+](https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-training-course/), [NIST CSF](https://www.nist.gov/cyberframework) |
-| **Month 3** | Threats, vulns & MITRE            | Study OWASP Top 10 and MITRE ATT&CK; read recent breach case studies; learn ransomware, phishing, supply-chain, AI threats | [OWASP Top 10](https://owasp.org/www-project-top-ten/), [MITRE ATT&CK](https://attack.mitre.org/), [Krebs on Security](https://krebsonsecurity.com/) |
-| **Month 4** | Hands-on tools                    | Wireshark, Nmap, Burp Suite, Metasploit, basic Splunk/ELK; start the TryHackMe beginner path                            | [TryHackMe](https://tryhackme.com/), [Wireshark](https://www.wireshark.org/), [PortSwigger Academy](https://portswigger.net/web-security)      |
-| **Month 5** | Practical skills + projects       | Take the Security+ exam; build out your home lab (AD or SOC); complete your first CTFs; document everything on GitHub    | [Security+](https://www.comptia.org/certifications/security), [DetectionLab](https://github.com/clong/DetectionLab), [picoCTF](https://picoctf.org/), [CTFtime](https://ctftime.org/) |
-| **Month 6** | Specialize + network              | Pick a track (SOC, pentest, cloud, GRC, AI security); attend a virtual conference or local meetup; polish LinkedIn; start applying | [BSides](http://www.securitybsides.com/), [LinkedIn](https://www.linkedin.com/), [r/cybersecurity](https://www.reddit.com/r/cybersecurity/)   |
+| Month | Focus Area | Activities | Resources |
+|---|---|---|---|
+| **Month 1** | Networking + Linux | Set up VirtualBox with Ubuntu and Kali; learn networking basics; practice the Linux CLI | [Cisco NetAcad](https://www.netacad.com/), [Linux Journey](https://linuxjourney.com/), [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) |
+| **Month 2** | Security fundamentals + Python | Begin Security+ (SY0-801); learn the CIA triad, AAA, and common threats; write small Python scripts | [Professor Messer SY0-801](https://www.professormesser.com/sy0-801-certification-course/), [Automate the Boring Stuff](https://automatetheboringstuff.com/), [NIST CSF](https://www.nist.gov/cyberframework) |
+| **Month 3** | Threats, web + ATT&CK | Study the OWASP Top 10:2025 and MITRE ATT&CK; read breach case studies; learn ransomware, phishing, and supply chain attacks | [OWASP Top 10](https://top10.owasp.org/2025/), [MITRE ATT&CK](https://attack.mitre.org/), [PortSwigger Academy](https://portswigger.net/web-security) |
+| **Month 4** | Hands-on tools | Wireshark, Nmap, Burp Suite, Metasploit, and one SIEM; start the TryHackMe beginner path | [TryHackMe](https://tryhackme.com/), [Wireshark](https://www.wireshark.org/), [Wazuh](https://wazuh.com/) |
+| **Month 5** | AI security + projects | Complete the Web LLM attack labs; scan a local model with garak; build an AD, SOC, or agentic AI lab; publish write-ups | [Web LLM attacks](https://portswigger.net/web-security/llm-attacks), [garak](https://github.com/NVIDIA/garak), [GOAD](https://github.com/Orange-Cyberdefense/GOAD) |
+| **Month 6** | Certify, specialize + network | Take Security+; pick a track; join a CTF and a local meetup; polish LinkedIn; start applying | [Security+](https://www.comptia.org/en-us/certifications/security/), [CTFtime](https://ctftime.org/), [BSides](https://bsides.org/) |
 
 ---
 
@@ -452,6 +594,7 @@ A realistic plan. Adjust the pace to your schedule — full-time learners can co
 - **Build a portfolio** — a GitHub repo with documented labs, CTF write-ups, and tools you've written often beats certifications in technical interviews.
 - **Stay updated** 🔄 — subscribe to 2–3 newsletters *max* (avoid overload). [Risky Business](https://risky.biz/), [TLDR Sec](https://tldrsec.com/), and [BleepingComputer](https://www.bleepingcomputer.com/) are great starts.
 - **Master core tools** 🔧 — Wireshark, Nmap, Burp Suite, Metasploit, Splunk, the Linux CLI, and basic SIEM querying appear in nearly every job description.
+- **Use AI as a tutor, not a crutch** 🤖 — ask it to explain and quiz you, but solve labs yourself first. You cannot supervise an agent doing work you do not understand.
 - **Develop soft skills** — communication separates senior people from technicians. Practice writing clear reports and explaining technical concepts to non-technical stakeholders.
 - **Find a mentor** — ISC2 chapters, meetups, and thoughtful LinkedIn outreach. Most professionals will give 30 minutes to someone making genuine effort.
 - **Do CTFs** 🚩 — pick one per month from [CTFtime](https://ctftime.org/). Even failing teaches a lot.
@@ -482,7 +625,8 @@ A realistic plan. Adjust the pace to your schedule — full-time learners can co
 
 - [OWASP](https://owasp.org/) — open web application security; local chapters worldwide
 - [DEF CON Groups](https://defcongroups.org/) — local hacker meetups
-- [BSides](http://www.securitybsides.com/) — community-driven conferences globally
+- [BSides](https://bsides.org/) — community-driven conferences globally
+- [AI Village](https://aivillage.org/) — AI security and red teaming community
 - [ISC2 Chapters](https://www.isc2.org/chapters)
 - [ISACA Chapters](https://engage.isaca.org/home)
 - **Philippines:** [ROOTCON](https://www.rootcon.org/) — the premier PH hacking conference
@@ -496,13 +640,19 @@ A realistic plan. Adjust the pace to your schedule — full-time learners can co
 Start with networking and Linux fundamentals, then Security+ concepts. Do one hands-on lab (TryHackMe) per day and document what you learn publicly on GitHub. Aim for a first role like SOC Analyst Tier 1, junior analyst, or a help-desk → security pivot.
 
 ### Which certification should I get first?
-For most people, **CompTIA Security+** is the best first cert — it's widely required and satisfies DoD 8140. If budget is tight, the **Google Cybersecurity Certificate** is a strong, affordable starting point. **Network+** first if you lack networking background.
+For most people, **CompTIA Security+** is the best first cert — it's widely requested by employers. If budget is tight, the **Google Cybersecurity Certificate** is a strong, affordable starting point. **Network+** first if you lack networking background.
 
-### Is the ISC2 CC still free in 2026?
-No. The free "One Million Certified in Cybersecurity" program **closed to new enrollments on May 20, 2026**. The CC is now a standard paid exam (~$199 + $50 annual maintenance fee), and a refreshed exam outline takes effect **September 1, 2026**.
+### Is the ISC2 CC still free?
+No. The free "One Million Certified in Cybersecurity" program **closed to new enrollments on May 20, 2026**. The CC is now a paid exam with an annual maintenance fee, and its refreshed outline has applied since September 2026.
 
-### Should I take Security+ SY0-701 now or wait for SY0-801?
-Take **SY0-701** now if you're ready. It's proven, well-supported, and stays valid for three years regardless of version. Only wait for SY0-801 (expected to preview around late 2026, with new AI/LLM content) if you genuinely won't be ready until then or are targeting an AI-centric role.
+### Should I take Security+ SY0-701 or SY0-801?
+If you are starting now, study for **SY0-801**. If you are well into **SY0-701** material, finish and pass the English exam before it retires on **June 11, 2027**. Both earn the same Security+ credential, valid for three years.
+
+### Will AI replace cybersecurity jobs?
+It is changing them more than erasing them. AI handles more repetitive triage and scanning, while people set scope, verify findings, make risk decisions, and secure the AI itself. In the 2026 ISC2 study, 69% of professionals said their role will stay relevant as AI improves. Entry-level work is shifting, so learn the fundamentals *and* how to supervise AI tools.
+
+### Is agentic hacking legal?
+Only with permission. The same laws apply whether you or an AI agent sends the traffic, and you are responsible for what your agent does. Stick to your own lab, CTFs, and bug bounty programs whose rules allow automated tools.
 
 ### Do I need to know how to code?
 You don't need to be a software engineer, but you should be able to read and write scripts. Learn **Python** first, then **Bash**, and **PowerShell** if you'll work with Windows/Active Directory.
@@ -510,8 +660,8 @@ You don't need to be a software engineer, but you should be able to read and wri
 ### Is a degree required for cybersecurity?
 No. A degree helps with some employers, but hands-on skills, a portfolio, and relevant certs are what most hiring managers actually screen for.
 
-### What are the fastest-growing cybersecurity areas in 2026?
-**Cloud security**, **AI security** (securing AI systems and defending against AI-enabled attacks), **identity/IAM** (including non-human/machine identity), and **OT/ICS security** — all with significant talent gaps.
+### What are the fastest-growing cybersecurity areas in 2027?
+**Cloud security**, **AI security** (including AI red teaming and securing agents), **identity/IAM** (including non-human/machine identity), and **OT/ICS security** — all with significant talent gaps.
 
 ### How long does it take to get a cybersecurity job?
 With consistent effort, many people go from zero to a first entry-level role in roughly **6–12 months** — faster with prior IT experience, slower if studying part-time. The 6-month roadmap above is a realistic backbone.
@@ -521,6 +671,19 @@ With consistent effort, many people go from zero to a first entry-level role in 
 ## 🤗 Contributing
 
 Contributions are welcome! If you spot a broken link, an outdated fact, or have a resource to add, please [open an issue or a pull request](https://github.com/carlcastanas/Cybersecurity-Roadmap/pulls). Please keep resources free or clearly labeled, and prefer official/canonical sources.
+
+---
+
+## 🔔 Follow for Updates
+
+Tools, exams, and AI threats change fast, and this roadmap is updated to match. **Follow me on GitHub to get the latest updates in cybersecurity:**
+
+[![Follow @carlcastanas on GitHub](https://img.shields.io/badge/Follow-%40carlcastanas-181717?style=for-the-badge&logo=github)](https://github.com/carlcastanas)
+[![Star this repo](https://img.shields.io/badge/Star-this%20roadmap-FFD700?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlcastanas/Cybersecurity-Roadmap)
+
+- 👤 **Follow** [@carlcastanas](https://github.com/carlcastanas) for new cybersecurity projects and guides.
+- ⭐ **Star** this repo to save it and help others find it.
+- 👀 **Watch** this repo to be notified about its activity.
 
 ---
 
@@ -535,7 +698,7 @@ Contributions are welcome! If you spot a broken link, an outdated fact, or have 
 ## 🕒 Last Updated
 
 - **Timezone:** Philippine Standard Time (PHT) — UTC+8
-- **Last Updated:** July 6, 2026
-- **Version:** 2.1 — 2026 Edition
+- **Last Updated:** December 28, 2026
+- **Version:** 3.0 — 2027 Edition
 
 > If this roadmap helped you, please ⭐ the repo — it helps others find it. Happy learning, and stay safe online! 🎉🔐
