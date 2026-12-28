@@ -14,6 +14,7 @@ Welcome! 🎉 This guide helps you navigate a path into cybersecurity, from foun
 
 > **🆕 What's new in the 2027 edition**
 > - **Agentic hacking and defense:** a [new section](#-agentic-ai-hacking--defense) on how AI agents attack, how defenders use them, and how to secure them.
+> - **More hands-on help:** an [attack vs. defense map](#-attack-vs-defense-map), portfolio projects, a months 7–12 plan, interview questions, an incident response guide, and a glossary.
 > - **A current toolkit:** [what people use now](#-2027-toolkit) for offense, defense, cloud, and AI security. Unmaintained projects were removed.
 > - **Security+ changed:** **SY0-801** launched November 17, 2026, and **SY0-701** (English) retires **June 11, 2027**.
 > - **CySA+ changed:** **CS0-004** is current; the English CS0-003 exam retired December 22, 2026.
@@ -30,22 +31,28 @@ Welcome! 🎉 This guide helps you navigate a path into cybersecurity, from foun
 4. [💻 Programming & Scripting](#-programming--scripting)
 5. [🤖 Agentic AI: Hacking & Defense](#-agentic-ai-hacking--defense)
 6. [🧰 2027 Toolkit](#-2027-toolkit)
-7. [🌐 Specialization Tracks](#-specialization-tracks)
-8. [🔮 Emerging Areas (2027 Focus)](#-emerging-areas-2027-focus)
-9. [🧪 Practical Experience & Labs](#-practical-experience--labs)
-10. [📚 Continuous Learning](#-continuous-learning)
-11. [📺 YouTube Channels](#-youtube-channels)
-12. [💼 Job Roles & Salaries](#-job-roles--salaries)
-13. [🔐 Improving Your Skills](#-improving-your-skills)
-14. [💼 Finding a Job](#-finding-a-job)
-15. [📜 Certifications](#-certifications)
-16. [📅 6-Month Roadmap](#-6-month-roadmap)
-17. [📈 Tips for Success](#-tips-for-success)
-18. [📚 Recommended Books](#-recommended-books)
-19. [🤝 Communities](#-communities)
-20. [❓ Frequently Asked Questions](#-frequently-asked-questions)
-21. [🤗 Contributing](#-contributing)
-22. [🔔 Follow for Updates](#-follow-for-updates)
+7. [🎯 Attack vs. Defense Map](#-attack-vs-defense-map)
+8. [🌐 Specialization Tracks](#-specialization-tracks)
+9. [🔮 Emerging Areas (2027 Focus)](#-emerging-areas-2027-focus)
+10. [🧪 Practical Experience & Labs](#-practical-experience--labs)
+11. [📚 Continuous Learning](#-continuous-learning)
+12. [📺 YouTube Channels](#-youtube-channels)
+13. [💼 Job Roles & Salaries](#-job-roles--salaries)
+14. [🔐 Improving Your Skills](#-improving-your-skills)
+15. [💼 Finding a Job](#-finding-a-job)
+16. [🎤 Interview Questions to Practice](#-interview-questions-to-practice)
+17. [🚨 Incident Response Quick Guide](#-incident-response-quick-guide)
+18. [📜 Certifications](#-certifications)
+19. [📅 6-Month Roadmap](#-6-month-roadmap)
+20. [🚀 Months 7–12: Go Deeper](#-months-712-go-deeper)
+21. [🛠 Portfolio Projects](#-portfolio-projects)
+22. [📈 Tips for Success](#-tips-for-success)
+23. [📚 Recommended Books](#-recommended-books)
+24. [🤝 Communities](#-communities)
+25. [📖 Glossary](#-glossary)
+26. [❓ Frequently Asked Questions](#-frequently-asked-questions)
+27. [🤗 Contributing](#-contributing)
+28. [🔔 Follow for Updates](#-follow-for-updates)
 
 ---
 
@@ -222,7 +229,7 @@ Learn these three lists:
 
 ### How defenders use AI
 - **AI-assisted SOC:** [Microsoft Security Copilot](https://www.microsoft.com/en-us/security/business/ai-machine-learning/microsoft-security-copilot), [CrowdStrike Charlotte AI](https://www.crowdstrike.com/en-us/platform/charlotte-ai/), [Google Security Operations](https://cloud.google.com/security/products/security-operations), and [SentinelOne Purple AI](https://www.sentinelone.com/platform/purple/) triage alerts, summarize incidents, and help write queries.
-- **Code review:** [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) and similar tools review pull requests for vulnerabilities.
+- **Code review:** AI reviewers and scanners such as [CodeQL](https://codeql.github.com/) check pull requests for vulnerabilities before they ship.
 - **Your job:** check the evidence behind an AI verdict, tune detections, and decide on containment.
 
 ---
@@ -268,6 +275,25 @@ You do not need every tool here. Learn the **bold** ones first, then go deep in 
 - **Zero Trust access** and network segmentation.
 - **Immutable, tested backups** against ransomware.
 - **An inventory of AI tools and agents**, including unapproved "shadow AI."
+
+---
+
+## 🎯 Attack vs. Defense Map
+
+Learn every attack together with its defense. This is how strong analysts and pentesters think.
+
+| Attack | How it works | How to detect it | How to stop it |
+|---|---|---|---|
+| Phishing and AI-made lures | Tricks a person into giving access | Mail gateway alerts, user reports, unusual sign-ins | Passkeys, email authentication (SPF, DKIM, DMARC), training |
+| Deepfake voice or video fraud | Impersonates an executive or relative | Urgent, unusual payment requests | Call back on a known number; require two approvers |
+| Infostealers and session theft | Steals passwords and browser cookies | Sign-ins from new devices, reused sessions | EDR, short sessions, device-bound credentials |
+| MFA fatigue | Sends push prompts until one is approved | Many denied prompts | Phishing-resistant MFA, number matching |
+| Ransomware | Steals and encrypts data | Mass file changes, deleted backups | Segmentation, EDR, offline or immutable backups |
+| Active Directory abuse | Kerberoasting, weak delegation, relayed logins | Unusual ticket requests, new admin accounts | Tiered admin, strong service passwords, remove old protocols |
+| Cloud misconfiguration | Public storage or excessive permissions | Posture scans, audit logs | Least privilege, policy as code |
+| Supply chain compromise | A malicious package or build step | Unexpected install scripts or network calls | Lockfiles, SBOMs, signed builds, delayed updates |
+| Web application attacks | Broken access control, injection, SSRF | WAF and application logs | Server-side checks, safe queries, testing |
+| Prompt injection | Hidden instructions hijack an AI agent | Unexpected tool calls | Least privilege, human approval, isolation |
 
 ---
 
@@ -533,6 +559,45 @@ Track applications in a spreadsheet, ask for feedback on rejections, and keep le
 
 ---
 
+## 🎤 Interview Questions to Practice
+
+**Fundamentals**
+- What happens when you type a URL into a browser?
+- What is the difference between encryption, hashing, and encoding?
+- What is the difference between a vulnerability, a threat, and a risk?
+
+**Blue team**
+- A user clicked a phishing link. What do you do in the first 30 minutes?
+- How do you tell a true positive from a false positive?
+- Which Windows logs would you check for a suspicious login?
+
+**Red team**
+- How do you agree on scope before a test?
+- Explain Kerberoasting, and how you would detect and prevent it.
+- How would you explain a critical finding to an executive?
+
+**AI security**
+- What is the difference between direct and indirect prompt injection?
+- An AI triage tool closed an alert as harmless. How do you check it?
+- What permissions would you give an AI agent that reads support tickets?
+
+---
+
+## 🚨 Incident Response Quick Guide
+
+1. **Confirm** — check the evidence and record the time, systems, and accounts involved.
+2. **Escalate** — tell the incident lead. Use a separate channel if email or chat may be compromised.
+3. **Contain** — isolate affected devices, but avoid powering them off, because memory holds evidence.
+4. **Cut off access** — revoke sessions and tokens, then reset credentials, including service accounts and API keys.
+5. **Preserve** — save logs, disk images, and memory before cleaning up.
+6. **Remove and recover** — fix the cause, restore from known-good backups, and watch closely.
+7. **Report** — involve legal early, because notification deadlines can be short.
+8. **Learn** — hold a blameless review and improve your detections.
+
+For ransomware, start with [CISA StopRansomware](https://www.cisa.gov/stopransomware) and check [No More Ransom](https://www.nomoreransom.org/) for free decryption tools.
+
+---
+
 ## 📜 Certifications
 
 Certifications build credibility, validate knowledge, and unlock job filters — but they don't replace experience. Be strategic about which ones you pursue.
@@ -589,6 +654,43 @@ A realistic plan. Adjust the pace to your schedule — full-time learners can co
 
 ---
 
+## 🚀 Months 7–12: Go Deeper
+
+Pick **one** track after the 6-month plan and finish the proof of work.
+
+| Track | Months 7–9 | Months 10–12 | Proof of work |
+|---|---|---|---|
+| **SOC / blue team** | SIEM queries, Windows logs, Sigma rules | Threat hunting, CySA+ | 10 detections mapped to ATT&CK |
+| **Pentesting** | Web Academy labs, Active Directory | OSCP-style practice, report writing | 3 professional reports on lab targets |
+| **Cloud security** | IAM, logging, flaws.cloud, CloudGoat | Infrastructure as code scanning, cloud certification | A hardened cloud project with before-and-after results |
+| **GRC** | NIST CSF 2.0, ISO 27001, risk registers | Vendor and AI risk, privacy law | A sample risk assessment and policy set |
+| **AI security** | OWASP LLM and Agentic lists, garak, PyRIT | Agent testing, SecAI+ | An AI red team report with fixes |
+
+---
+
+## 🛠 Portfolio Projects
+
+**Beginner**
+1. Scan your own home network with Nmap and document how you hardened it.
+2. Analyze a phishing email and write a one-page report.
+3. Write a Python script that finds failed logins in a log file.
+
+**Intermediate**
+
+4. Build a Wazuh or Elastic lab, simulate five attacks with Atomic Red Team, and detect them.
+5. Deploy GOAD, map attack paths in BloodHound, then fix them.
+6. Add Semgrep, Trivy, and Gitleaks to a CI/CD pipeline.
+
+**Advanced**
+
+7. Compare an AI pentesting agent with your own manual test of the same vulnerable app.
+8. Red team a chatbot or MCP server you built, then fix the weaknesses and retest.
+9. Create a cryptographic inventory and a post-quantum migration plan for a sample company.
+
+> Each write-up should cover the **goal, setup, steps, evidence, fix, and lessons learned**. Remove real IP addresses, credentials, and personal data before publishing.
+
+---
+
 ## 📈 Tips for Success
 
 - **Build a portfolio** — a GitHub repo with documented labs, CTF write-ups, and tools you've written often beats certifications in technical interviews.
@@ -631,6 +733,24 @@ A realistic plan. Adjust the pace to your schedule — full-time learners can co
 - [ISACA Chapters](https://engage.isaca.org/home)
 - **Philippines:** [ROOTCON](https://www.rootcon.org/) — the premier PH hacking conference
 - **Discord:** TCM Security, John Hammond, NetworkChuck, and the official Hack The Box community servers
+
+---
+
+## 📖 Glossary
+
+| Term | Meaning |
+|---|---|
+| **Agentic AI** | AI that plans and takes actions with tools, not just text |
+| **EDR / XDR** | Detection and response on devices / across devices, identity, email, and cloud |
+| **IOC / TTP** | Evidence of an attack / how an attacker operates |
+| **Lateral movement** | Moving from one compromised system to others |
+| **LOLBins** | Built-in system tools abused by attackers |
+| **MCP** | Model Context Protocol, a standard for connecting AI apps to tools and data |
+| **NHI** | Non-human identity, such as a service account, API key, or AI agent |
+| **RAG** | Giving an AI model relevant documents before it answers |
+| **SIEM / SOAR** | Collects and searches logs / automates the response |
+| **SBOM** | A list of the components inside a piece of software |
+| **Zero-day** | A flaw exploited before a fix is available |
 
 ---
 
@@ -685,6 +805,14 @@ Tools, exams, and AI threats change fast, and this roadmap is updated to match. 
 - ⭐ **Star** this repo to save it and help others find it.
 - 👀 **Watch** this repo to be notified about its activity.
 
+### 🗺️ More Roadmaps
+
+- [IT Curriculum and Training Guide](https://github.com/carlcastanas/IT-curriculum-guide) — a broad 2-year IT curriculum
+- [Web Development Roadmap](https://github.com/carlcastanas/Web-Development-Roadmap) — frontend to full stack in 6 months
+- [Computer Science Roadmap](https://github.com/carlcastanas/Computer-Science-Roadmap) — a 4-year computer science path
+- [Software Engineer Roadmap](https://github.com/carlcastanas/Software-Engineer-Roadmap-2) — skills, portfolio, and career growth
+- [IT Beginners Guide](https://github.com/carlcastanas/IT-GUIDE) — BSIT subjects with matching resources
+
 ---
 
 ## Connect with Me
@@ -699,6 +827,6 @@ Tools, exams, and AI threats change fast, and this roadmap is updated to match. 
 
 - **Timezone:** Philippine Standard Time (PHT) — UTC+8
 - **Last Updated:** December 28, 2026
-- **Version:** 3.0 — 2027 Edition
+- **Version:** 3.1 — 2027 Edition
 
 > If this roadmap helped you, please ⭐ the repo — it helps others find it. Happy learning, and stay safe online! 🎉🔐
